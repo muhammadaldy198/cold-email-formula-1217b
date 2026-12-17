@@ -10,4 +10,5 @@ a metric and timeframe, a 15-minute no-deck ask, a day-3
 follow-up that offers to close the loop, and hard rules:
 one trigger, one pain, one proof, one ask, under 75 words.
 Every bracket fills in two minutes from a launch, hire or
-post, so a rep never stares at a blank template.
+post, so a rep never stares at a blank template. The
+follow-up gives an easy no, which is what gets replies.
